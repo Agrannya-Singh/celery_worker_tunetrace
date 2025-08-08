@@ -1,0 +1,18 @@
+# FastAPI and Server
+fastapi
+uvicorn[standard]
+
+# Celery and Redis for Background Tasks
+celery
+redis
+
+# Database
+sqlalchemy
+
+# Spotify API and Environment Variables
+requests
+python-dotenv
+
+# Machine Learning and Data Handling
+numpy
+scikit-learn
